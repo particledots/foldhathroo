@@ -16,4 +16,5 @@ The first build: everything in the approved plan, with the real panel and the co
 - Checks: the engine self-test with loudness, aliasing and CPU limits, the plugin-layer check, auval and pluginval as hard
   gates.
 
-Logic test: waiting.
+Logic test (both Macs, 2026-12-24, run 51618020273): works. The whole test list passed on the M4 Mac mini (macOS Tahoe, Logic
+Pro 11.2.2) and the Intel Mac (macOS 12.7.8, Logic Pro 10.7.8); the list is in the README's Test results.

@@ -11,7 +11,7 @@ sheet were used only to understand what the controls do.
 In Logic: **Audio Units > particledots > foldathroo** (Audio FX slot), or **AU MIDI-controlled Effects > particledots >
 foldathroo** (instrument slot of a Software Instrument track).
 
-Status: **0.1.0 (milestone 1 of 1) built and checked; waiting for its test in Logic.**
+Status: **finished. 0.1.0 (milestone 1 of 1) tested in Logic on both Macs, 2026-12-24: works.**
 
 ## The panel
 
@@ -179,4 +179,14 @@ License, `plugin/Fonts/OFL-Marcellus.txt`), both built into the plugin.
 
 ## Test results
 
-**Milestone 1 (0.1.0)**: not yet tested in Logic.
+**Milestone 1 (0.1.0), 2026-12-24: works, on both Macs.** M4 Mac mini (macOS Tahoe, Logic Pro 11.2.2) and Intel Mac (macOS
+12.7.8, Logic Pro 10.7.8), run 51618020273. Bryn's report: "everything works". The test list was:
+
+- Installing with the installer.
+- As an Audio FX on a playing track: obvious folding at first load, about as loud as with the plugin off, the pictures moving.
+- Fold and Bias from end to end, all four Shapes, Drive on the Input and the Output: no crackles, pops or big jumps; silence
+  with the fader at the bottom.
+- Strike by Track hits with the fader down; Sixteenth Strikes in time with the song; Summed Wavefolder with a second track in
+  the Side Chain menu.
+- As an AU MIDI-controlled effect: West Coast Bongo in tune with a piano at C3, C4 and C5; Burst Generator striking five times.
+- Zoom and Quality saved with the project.
